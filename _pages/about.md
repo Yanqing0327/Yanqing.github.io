@@ -33,6 +33,7 @@ I am always excited to work with motivated students and researchers interested i
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🚀 We open-source [**OpenEmbed**](https://ucsc-vlaa.github.io/OpenEmbed/), a family of 0.8B to 9B multimodal embedding models competitive with leading industry embedders, together with their post-training data, training code, and weights!
 - *2026.10*: &nbsp;🏔️ We release [**ALPS**](https://ucsc-vlaa.github.io/ALPS/), a pretrained visual state encoder for world models that unifies physical-state information, native language alignment, and pixel reconstruction in a single set of patch tokens!
 - *2026.06*: &nbsp;✨ I started a new Student Researcher project at Google, working in the Gemini tuning quality team.
 - *2026.04*: &nbsp;🎉 [**CAST**](https://ucsc-vlaa.github.io/CAST/) is accepted to ICML 2026!
@@ -43,6 +44,18 @@ I am always excited to work with motivated students and researchers interested i
 - *2024.11*: &nbsp;🚀 We release [CLIPS](https://ucsc-vlaa.github.io/CLIPS/), which achieves SOTA results in zero-shot image-text retrieval on MSCOCO and Flickr30K and enhances the visual capability of LLaVA.
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='images/openembed_teaser.png' alt="OpenEmbed teaser" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://arxiv.org/abs/2612.02432)
+
+**Yanqing Liu**, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou, Cihang Xie
+
+[**Project**](https://ucsc-vlaa.github.io/OpenEmbed/) &nbsp; [**Paper**](https://arxiv.org/pdf/2612.02432) &nbsp; [**Github**](https://github.com/UCSC-VLAA/OpenEmbed) &nbsp; [**Models**](https://huggingface.co/collections/UCSC-VLAA/openembed) &nbsp; [**Data**](https://huggingface.co/datasets/UCSC-VLAA/OpenEmbed-Data)
+- TL;DR: OpenEmbed is a family of 0.8B to 9B **multimodal embedding models** released with their post-training data, training code, cached teacher embeddings, and weights.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='images/alps_teaser.jpg' alt="ALPS teaser" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
